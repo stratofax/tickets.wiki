@@ -4,8 +4,7 @@ Here's where we put our project documentation, like the [System Requirements](ht
 
 ***
 
-Hi
-i got some free ticketing system solution i am sending you few links that i like most
+Hi, I got some free ticketing system solution I am sending you few links that I like most
 ### **/* Ticketing system requirements */**
 
 * https://osticket.com/editions/
