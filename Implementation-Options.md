@@ -10,7 +10,6 @@ These platforms require a host server. Some prominent examples, in alphabetical 
 
 ## Other options
 
-* https://osticket.com/editions/
 * https://www.uvdesk.com/en/blog/3-free-open-source-ticket-system/
 * https://freescout.net/
 * https://www.hesk.com/
