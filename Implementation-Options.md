@@ -2,7 +2,7 @@
 
 These platforms require a host server. Some prominent examples, in alphabetical order, include:
 
-- [[Bugzilla](https://www.bugzilla.org/)](https://www.bugzilla.org/), from Mozilla, is based on Perl
+- [[Bugzilla](https://www.bugzilla.org/), from Mozilla, is based on Perl
 - [Mantis Bug Tracker](https://mantisbt.org/download.php) is focused on software development
 - [osTicket | Support Ticketing System](https://osticket.com/) is open source, but also offers a cloud-hosted option
 - [peppermint.sh](https://peppermint.sh/) is a Open Source Ticket Management System inspired by FreshDesk, written in JavaScript, also available in the [Linode Marketplace - Peppermint Open Source Ticket Management](https://www.linode.com/marketplace/apps/peppermint-lab/peppermint/) for quick installation.
